@@ -354,7 +354,7 @@ harfbuzz mingw-harfbuzz
 jpeg mingw-libjpeg-turbo
 json mingw-jansson
 lcms2 mingw-lcms2
-native-compilation mingw-libgccjit
+native-compilation mingw-libgccjit mingw-gcc
 png mingw-libpng
 rsvg mingw-librsvg
 tiff mingw-libtiff
